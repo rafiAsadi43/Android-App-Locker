@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">App Locker</string>
+    <string name="service_notification_title">App Locker Active</string>
+    <string name="service_notification_desc">Monitoring protected applications in the background</string>
+    <string name="unlock_title">Application Locked</string>
+    <string name="biometric_prompt_title">Unlock Application</string>
+    <string name="biometric_prompt_subtitle">Use your biometric credential to access this app</string>
+    <string name="device_admin_label">App Locker Anti-Uninstall Guard</string>
+    <string name="device_admin_description">Protects App Locker against unauthorized uninstallation and tampering.</string>
+</resources>

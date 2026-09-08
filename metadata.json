@@ -1,0 +1,6 @@
+{
+  "name": "App Locker",
+  "description": "Secure application locker with PIN and Biometric authentication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
