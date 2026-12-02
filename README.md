@@ -92,44 +92,9 @@ Declared in `app/src/main/AndroidManifest.xml`:
 
 ---
 
-## Getting Started
 
-### Prerequisites
-
-- **Android Studio** (latest stable with JDK 11+)
-- **Android SDK** with Platform 36
-- **Gradle** (or Android Studio's embedded Gradle)
-
-### Build the App
-
-1. Clone the repository:
-   ```bash
-   git clone <your-repo-url>
-   cd <repo-folder>
-   ```
-2. Build the debug APK:
-   ```bash
-   gradle assembleDebug
-   ```
-   *(If using a local project with Gradle Wrapper outside this environment, `./gradlew assembleDebug` also works.)*
-
-### Run Unit Tests
-
-The project includes JVM unit and Robolectric tests in `app/src/test/java/com/example/`:
-
-```bash
-gradle :app:testDebugUnitTest
-```
-
-### First-Launch Setup on Device / Emulator
-
-1. Create a 4–6 digit **Master PIN** during onboarding.
-2. Grant **Usage Access** (`Settings > Usage access`) and **Display over other apps**.
-3. *(Android 13+)* Allow **Notifications** so the foreground protection service can run continuously.
-4. *(Optional)* Enable **Anti-Uninstall Protection (Device Admin)** during onboarding or in **Security Settings**.
 
 ---
 
 ## License
 
-Specify your preferred license here (e.g., MIT or Apache-2.0).
